@@ -1,0 +1,34 @@
+{
+  "LogisticRegression": {
+    "roc_auc": 0.7729,
+    "pr_auc": 0.4133,
+    "logloss": 0.2979,
+    "brier": 0.0851,
+    "lift_top10": 4.25
+  },
+  "HistGradientBoosting": {
+    "roc_auc": 0.8049,
+    "pr_auc": 0.4578,
+    "logloss": 0.2819,
+    "brier": 0.0808,
+    "lift_top10": 4.38
+  },
+  "CatBoost": {
+    "roc_auc": 0.8071,
+    "pr_auc": 0.4659,
+    "logloss": 0.2799,
+    "brier": 0.08,
+    "lift_top10": 4.42
+  },
+  "CatBoost + isotonic": {
+    "roc_auc": 0.806,
+    "pr_auc": 0.4418,
+    "logloss": 0.2837,
+    "brier": 0.08,
+    "lift_top10": 4.42
+  },
+  "_catboost_cv_auc": {
+    "mean": 0.7991,
+    "std": 0.0102
+  }
+}
